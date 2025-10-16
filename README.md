@@ -1,0 +1,1 @@
+This Python program is a simple interactive form system that collects and validates user input. It asks for the user’s name, preferred activity, and CGPA, ensuring all inputs are valid and within range. The program then displays a neat summary of the entered information, demonstrating input handling, data validation, and user interaction concepts.
